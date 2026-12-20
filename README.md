@@ -1,4 +1,4 @@
-# nix-sel4-example
+# sel4-example
 
 A working [seL4 Microkit](https://docs.sel4.systems/projects/microkit/) system you can clone and boot. Built with [nix-sel4](https://github.com/conao3/nix-sel4).
 
